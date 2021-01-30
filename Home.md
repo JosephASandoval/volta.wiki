@@ -1,9 +1,7 @@
 Welcome to the volta wiki!
 
-Welcome to the bluebird wiki!
-
 Bluebird Design Documents
-Bluebird Live
+Volta Live
 
 MVP list
 Schema
