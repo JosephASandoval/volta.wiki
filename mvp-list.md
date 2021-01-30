@@ -1,5 +1,5 @@
 # MVP List
-Volta, a Tesla clone, is an ecommerce application that allows users to search for and purchase new and used Volta electric vehicles. Users can also publicly share short reviews and comments for all Volta products that can be viewed and liked by other users.
+Volta, a Tesla clone, is an ecommerce application that allows users to search for and purchase new and used Volta electric vehicles. Users can also publicly share short reviews and comments for all Volta products that can be viewed by other users.
 
 ### 1. Hosting on Heroku (02/09/2021)
 
