@@ -1,6 +1,6 @@
 Welcome to the volta wiki!
 
-Bluebird Design Documents
+Volta Design Documents
 Volta Live
 
 MVP list
