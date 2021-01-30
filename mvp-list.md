@@ -9,9 +9,9 @@ Volta, a Tesla clone, is an ecommerce application that allows users to search fo
 * Users can't use certain features without logging in (creating comments & reviews)
 
 ### 3. Comments/reviews (02/12/2021, 2 days)
-* Logged in users can create comments/reviews
-* Users can view other users' comments/reviews
-* Logged in users can edit their own comments/reviews
+* Logged in users can create comments/reviews on products
+* Users can view other users' comments/reviews on products
+* Logged in users can edit their own comments/reviews on products
 
 ### 4. Shopping Cart (02/16/2021, 2 days)
 * Logged in users can add items to their shopping cart
