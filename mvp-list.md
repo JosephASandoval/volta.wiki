@@ -1,21 +1,27 @@
 MVP List
-Bluebird, a Twitter clone, is a social media application that allows users to publicly share short snippets of text that can be viewed and liked by other users.
+Volta, a Tesla clone, is an ecommerce application that allows users to search for and purchase new and used Volta electric vehicles. Users can also publicly share short reviews and comments for all Volta products that can be viewed and liked by other users.
 
-1. Hosting on Heroku (04/03/2018)
-2. New account creation, login, and guest/demo login (04/04/2018, 2 days)
+1. Hosting on Heroku (02/09/2021)
+
+2. New account creation, login, and guest/demo login (02/10/2021, 2 days)
 Users can sign up, sign in, log out
 Users can use a demo login to try the site
-Users can't use certain features without logging in (creating chirps & likes)
-3. Chirps (04/06/2018, 2 days)
-Logged in users can create chirps
-Users can view a list chirps
-Logged in users can edit existing chirps
-4. Likes (04/10/2018, 2 days)
-Logged in users can 'like' chirps
-The like count is displayed for each chirp
-5. Dashboard and Profile (04/11/2018, 1 day)
-Users have a private dashboard of other user's chirps
-Users have a public profile of their own chirps
-6. Search Users (04/12/2018, 1 day)
-Users can search for other users through text to see that user's profile
-7. Production README (04/13/2018, 0.5 days)
+Users can't use certain features without logging in (creating comments & reviews)
+
+3. Comments/reviews (02/12/2021, 2 days)
+Logged in users can create comments/reviews
+Users can view other users' comments/reviews
+Logged in users can edit their own comments/reviews
+
+4. Shopping Cart (02/16/2021, 2 days)
+Logged in users can add items to their shopping cart
+Logged in users can remove items from their shopping cart
+The item count is displayed on their shopping cart
+
+5. Product Listing (02/17/2021, 1 day)
+Products are listed with price on the homepage
+
+6. Search (02/18/2021, 1 day)
+Users can search for products
+
+7. Production README (02/19/2021, 0.5 days)
