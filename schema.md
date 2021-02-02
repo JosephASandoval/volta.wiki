@@ -29,6 +29,6 @@
 * `author_id` references users
 * index on `author_id`
 
-
+## `likes`
 
 
