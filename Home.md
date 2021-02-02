@@ -5,7 +5,7 @@ Welcome to the volta wiki!
 Volta Live
 
 * [MVP list](https://github.com/JosephASandoval/volta/wiki/mvp-list)
-* Schema
+* [Schema](https://github.com/JosephASandoval/volta/wiki/schema)
 * Sample State
 * Frontend routes and components
 * Backend routes
