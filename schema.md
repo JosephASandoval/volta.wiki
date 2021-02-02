@@ -22,26 +22,42 @@
 |---------------|-----------|--------------------------------|
 | `id`          |  integer  | not null, primary key          |
 | `body`        |   string  | not null                       |
-| `user_id`     |  integer  | not null, indexed, foreign key |
+| `author_id`   |  integer  | not null, indexed, foreign key |
+| `product_id`  |  integer  | not null, indexed, foreign key |
 | `created_at`  |  datetime | not null                       |
 | `updated_at`  |  datetime | not null                       |
 
-* `user_id` references users
+* `author_id` references users
 * index on `user_id`
+* `product_id` references products
+* index on `product_id`
 
-## `likes`
+## `product`
 
 | column name   | data type | details                        |
 |---------------|-----------|--------------------------------|
 | `id`          |  integer  | not null, primary key          |
-| `user_id`     |  integer  | not null, indexed, foreign key |
-| `chirp_id`    |  integer  | not null, indexed, foreign key |
+| `name`        |   string  | not null, indexed, unique      |
+| `price`       |  integer  | not null, indexed              |
+| `cart_id`     |  integer  | indexed, foreign key           |
 | `created_at`  |  datetime | not null                       |
 | `updated_at`  |  datetime | not null                       |
 
-* `user_id` references `users`
-* `chirp_id` references `chirps`
-* index on `[:chirp_id, :user_id], unique: true`
+* `cart_id` references carts
+* index on `cart_id`
+* index on `name, unique: true`
+* index on `price`
 
-// We don't need a separate index for `chirp_id` or `user_id` because the first index adds it for us.
+## `cart`
 
+| column name   | data type | details                        |
+|---------------|-----------|--------------------------------|
+| `id`          |  integer  | not null, primary key          |
+| `owner_id`    |  integer  | not null, indexed, foreign key |
+| `item_count`  |  integer  | not null, indexed              |
+| `created_at`  |  datetime | not null                       |
+| `updated_at`  |  datetime | not null                       |
+
+* `owner_id` references `users`
+* index on `owner_id`
+* index on `item_count`
