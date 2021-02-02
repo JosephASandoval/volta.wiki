@@ -32,7 +32,7 @@
 * `product_id` references products
 * index on `product_id`
 
-## `product`
+## `products`
 
 | column name   | data type | details                        |
 |---------------|-----------|--------------------------------|
@@ -48,7 +48,7 @@
 * index on `name, unique: true`
 * index on `price`
 
-## `cart`
+## `carts`
 
 | column name   | data type | details                        |
 |---------------|-----------|--------------------------------|
