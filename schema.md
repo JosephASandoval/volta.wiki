@@ -39,9 +39,9 @@
 | `created_at`  |  datetime | not null                       |
 | `updated_at`  |  datetime | not null                       |
 
-* user_id references users
-* chirp_id references chirps
-* index on [:chirp_id, :user_id], unique: true
+* `user_id` references `users`
+* `chirp_id` references `chirps`
+* index on `[:chirp_id, :user_id], unique: true`
 
-// We don't need a separate index for chirp_id or user_id because the first index adds it for us.
+// We don't need a separate index for `chirp_id` or `user_id` because the first index adds it for us.
 
