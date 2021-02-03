@@ -18,12 +18,14 @@
       1: {
         id: 1,
         body: "Really fast!",
-        authorId: 17
+        authorId: 17,
+        productId: 2
       },
       2: {
         id: 2,
         body: "Great look!",
-        authorId: 23
+        authorId: 23,
+        productId: 1
       }
     },
     products: {
@@ -31,25 +33,25 @@
         id: 1,
         name: "Model Z",
         price: 120000,
-        cart_id: 24
+        cartId: 24
       },
       2: {
         id: 2,
         name: "Model 7",
         price: 70000,
-        cart_id: 45
+        cartId: 45
       }
     },
     carts: {
       1: {
         id: 1,
-        owner_id: 16,
-        item_count: 2
+        ownerId: 16,
+        itemCount: 2
       },
       2: {
         id: 2,
-        owner_id: 34,
-        item_count: 4
+        ownerId: 34,
+        itemCount: 4
       }
     } 
   },
