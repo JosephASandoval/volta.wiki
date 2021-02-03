@@ -6,6 +6,6 @@ Volta Live
 
 * [MVP list](https://github.com/JosephASandoval/volta/wiki/mvp-list)
 * [Schema](https://github.com/JosephASandoval/volta/wiki/schema)
-* Sample State
+* [Sample State](https://github.com/JosephASandoval/volta/wiki/sample-state)
 * Frontend routes and components
 * Backend routes
