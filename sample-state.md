@@ -2,7 +2,6 @@
 
 {
   entities: {
-
     comments: {
       1: {
         id: 1,
@@ -20,7 +19,6 @@
         authorId: 11
       }
     },
-
     users: {
       11: {
         id: 11,
@@ -32,23 +30,18 @@
         imgUrl: "https://cdn.pixabay.com/photo/2015/10/01/16/43/toucan-967334_960_720.jpg"
       }
     }
-
   },
-
   session: {
     currentUser: 1
   },
-
   ui: {
     modalOpen: true
   },
-
   errors: {
     userErrors: [],
     sessionErrors: [],
     postErrors: []
   }
-
 }
 
 ```
