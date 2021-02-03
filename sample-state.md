@@ -2,34 +2,56 @@
 
 {
   entities: {
-    comments: {
+    users: {
       1: {
         id: 1,
-        body: "bluebirds like blueberries",
-        authorId: 11
+        username: "The_Real_Elon_Musk",
+        email: "spacex123@gmail.com"
       },
       2: {
         id: 2,
-        body: "bluebirds also like blue potatoes",
-        authorId: 25
-      },
-      3: {
-        id: 3,
-        body: "bluebirds are more like fruit",
-        authorId: 11
+        username: "Alessandro_Volta",
+        email: "electro@gmail.com"
       }
     },
-    users: {
-      11: {
-        id: 11,
-        username: "blue_macaw"
+    comments: {
+      1: {
+        id: 1,
+        body: "Really fast!",
+        authorId: 17
       },
-      25: {
-        id: 25,
-        username: "blue_toucan",
-        imgUrl: "https://cdn.pixabay.com/photo/2015/10/01/16/43/toucan-967334_960_720.jpg"
+      2: {
+        id: 2,
+        body: "Great look!",
+        authorId: 23
       }
-    }
+    },
+    products: {
+      1: {
+        id: 1,
+        name: "Model Z",
+        price: 120000,
+        cart_id: 24
+      },
+      2: {
+        id: 2,
+        name: "Model 7",
+        price: 70000,
+        cart_id: 45
+      }
+    },
+    carts: {
+      1: {
+        id: 1,
+        owner_id: 16,
+        item_count: 2
+      },
+      2: {
+        id: 2,
+        owner_id: 34,
+        item_count: 4
+      }
+    } 
   },
   session: {
     currentUser: 1
