@@ -6,19 +6,18 @@
 ## API Endpoints
 
 ### `users`
-* `GET /api/users` - returns the user information of displayed chirps and for the User Search feature
 * `POST /api/users` - sign up
 
 ### `session`
 * `POST /api/session` - log in
 * `DELETE /api/session` - log out
 
-### `chirps`
-* `GET /api/chirps` - returns relevant chirps (filtered by `data`/`params`)
-* `GET /api/chirps/:id` - returns chirp
-* `POST /api/chirps` - creates a chirp
-* `PATCH /api/chirps/:id` - edit a chirp
-* `DELETE /api/chirps/:id` - remove a chirp
+### `comments`
+* `GET /api/comments` - returns relevant comments (filtered by `data`/`params`)
+* `GET /api/comments/:id` - returns comment
+* `POST /api/comments` - creates a comment
+* `PATCH /api/comments/:id` - edit a comment
+* `DELETE /api/comments/:id` - remove a comment
 
 ### `likes`
 * `POST /api/likes` - like a chirp
