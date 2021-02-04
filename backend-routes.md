@@ -20,8 +20,7 @@
 * `DELETE /api/comments/:id` - remove a comment
 
 ### `products`
-* `GET /api/products` - returns the user information of displayed chirps and for the User Search feature
-* `POST /api/products` - like a chirp
-* `DELETE /api/products/:id` - unlike a chirp
+* `GET /api/products` - returns all of the products and information of displayed products; also, for the Product Search feature
+* `GET /api/products/:id` - shows a specific product and it's information
 
 Note: likes does not include a `GET` route because we will have these routes render the `api/chirps/show.json.jbuilder` view. See [Sample State](https://github.com/JosephASandoval/volta/wiki/sample-state).
