@@ -30,4 +30,4 @@
 * `GET /api/carts/:id` - shows a specific product and it's information
 * `PATCH /api/carts/:id` - updates the cart number of items
 
-Note: likes does not include a `GET` route because we will have these routes render the `api/chirps/show.json.jbuilder` view. See [Sample State](https://github.com/JosephASandoval/volta/wiki/sample-state).
+Note: likes does not include a `GET` route because we will have these routes render the `api/carts/show.json.jbuilder` view. See [Sample State](https://github.com/JosephASandoval/volta/wiki/sample-state).
