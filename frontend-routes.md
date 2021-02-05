@@ -9,7 +9,7 @@
   + `CartIndex`
     + `CartIndexItem`
 + `/users/:userId`
-  + `ProfileComponent`
+  + `UserProfileComponent`
   + `CommentIndex`
     + `CommentIndexItem`
 + `/products`
