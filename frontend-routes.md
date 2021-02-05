@@ -5,16 +5,23 @@
   + `SessionForm`
 + `/signup`
   + `SessionForm`
-+ `/feed`
-  + `ChirpIndex`
-    + `ChirpIndexItem`
++ `/users`  
+  + `CartIndex`
+    + `CartIndexItem`
 + `/users/:userId`
   + `ProfileComponent`
-  + `ChirpIndex`
-    + `ChirpIndexItem`
-+ `/chirps/new`
-  + `ChirpForm`
-+ `/chirps/:chirpId`
-  + `ChirpShow`
-+ `/chirps/:chirpId/edit`
-  + `ChirpForm`
+  + `CommentIndex`
+    + `CommentIndexItem`
++ `/products`
+  + `ProductIndex`
+    + `ProductIndexItem`
++ `/products/:productId`
+  + `ProductProfileComponent`
+  + `CommentIndex`
+    + `CommentIndexItem`
++ `/comments/new`
+  + `CommentForm`
++ `/comments/:commentId`
+  + `CommentShow`
++ `/comments/:commentId/edit`
+  + `CommentForm`
