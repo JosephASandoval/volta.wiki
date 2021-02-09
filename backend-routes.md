@@ -20,11 +20,9 @@
 * `DELETE /api/comments/:id` - remove a comment
 
 ### `products`
-* `GET /api/products` - returns all of the products and information of displayed products; also, for the product search feature
-* `GET /api/products/:id` - shows a specific product and it's information
-* `POST /api/products` - adds a product to a user's shopping cart
-* `DELETE /api/products/:id` - removes a product from a user's shopping cart
+* `GET /api/products` - returns all of the products (product index/home page)
+* `GET /api/products/:id` - shows a specific product and it's information (product show page)
 
-### `carts`
+### `cart_items`
 * `GET /api/carts` - returns all of the products in the user's shopping cart
 * `PATCH /api/carts/:id` - updates the cart number of items
