@@ -66,3 +66,18 @@
 * index on `owner_id`
 * `product_id` references `products` table
 * index on `product_id`
+
+## `purchased_items`
+
+| column name   | data type | details                        |
+|---------------|-----------|--------------------------------|
+| `id`          |  integer  | not null, primary key          |
+| `owner_id`    |  integer  | not null, indexed, foreign key |
+| `product_id`  |  integer  | not null, indexed, foreign key |
+| `created_at`  |  datetime | not null                       |
+| `updated_at`  |  datetime | not null                       |
+
+* `owner_id` references `users` table
+* index on `owner_id`
+* `product_id` references `products` table
+* index on `product_id`
