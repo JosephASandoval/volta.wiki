@@ -30,28 +30,38 @@
     },
     products: {
       1: {
-        id: 1,
-        name: "Model Z",
-        price: 120000,
-        cartId: 24
+        id: 2,
+        name: "Model 3",
+        price: 36000,
+        exteriorColor: "white",
+        interiorColor: "black",
+        wheelType: "Aero Wheels",
+        trim: "Standard",
+        selfDriving: false
       },
       2: {
         id: 2,
-        name: "Model 7",
-        price: 70000,
-        cartId: 45
+        name: "Model S",
+        price: 78000,
+        exteriorColor: "red",
+        interiorColor: "cream",
+        wheelType: "Arachnid Wheels",
+        trim: "Premium",
+        selfDriving: true
       }
     },
-    carts: {
+    cartItems: {
       1: {
         id: 1,
         ownerId: 16,
+        productId: 2,
         itemCount: 2
       },
       2: {
         id: 2,
         ownerId: 34,
-        itemCount: 4
+        productId: 1,
+        itemCount: 3
       }
     } 
   },
@@ -62,9 +72,7 @@
     modalOpen: true
   },
   errors: {
-    userErrors: [],
-    sessionErrors: [],
-    postErrors: []
+    errors: []
   }
 }
 
