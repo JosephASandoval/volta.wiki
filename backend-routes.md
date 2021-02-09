@@ -25,3 +25,7 @@
 * `POST /api/cart_items` - adds a product to the user's shopping cart
 * `PATCH /api/cart_items/:id` - updates the number of items in the user's shopping cart
 * `DELETE /api/cart_items/:id` - removes a product from the user's shopping cart
+
+### `purchased_items`
+* `GET /api/purchased_items` - returns all of the products a user purchased
+* `POST /api/purchased_items` - adds a product to the user's purchase history
