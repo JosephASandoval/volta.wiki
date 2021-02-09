@@ -63,6 +63,18 @@
         productId: 1,
         itemCount: 3
       }
+    },
+    purchasedItems: {
+      1: {
+        id: 3,
+        ownerId: 43,
+        productId: 2
+      },
+      2: {
+        id: 4,
+        ownerId: 57,
+        productId: 4
+      }
     } 
   },
   session: {
