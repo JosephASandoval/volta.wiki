@@ -29,9 +29,9 @@
 | `created_at`  |  datetime | not null                       |
 | `updated_at`  |  datetime | not null                       |
 
-* `author_id` references users
+* `author_id` references `users` table
 * index on `user_id`
-* `product_id` references products
+* `product_id` references `products` table
 * index on `product_id`
 
 ## `products`
@@ -45,7 +45,7 @@
 | `created_at`  |  datetime | not null                       |
 | `updated_at`  |  datetime | not null                       |
 
-* `cart_id` references carts
+* `cart_id` references `carts` table
 * index on `cart_id`
 * index on `name, unique: true`
 * index on `price`
@@ -60,5 +60,5 @@
 | `created_at`  |  datetime | not null                       |
 | `updated_at`  |  datetime | not null                       |
 
-* `owner_id` references `users`
+* `owner_id` references `users` table
 * index on `owner_id`
