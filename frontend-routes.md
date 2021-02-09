@@ -7,6 +7,8 @@
   + `SessionForm`
 + `/cart_items` - show user's shopping cart
   + `CartItemsIndex`
++ `/purchased_items` - show user's purchase history
+  + `PurchasedItemsIndex`
 + `/users/:userId` - user profile including their comments, purchase history and profile picture
   + `UserProfileComponent`
   + `CommentIndex`
