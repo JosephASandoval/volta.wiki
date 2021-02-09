@@ -13,9 +13,7 @@
 * `DELETE /api/session` - log out
 
 ### `comments`
-* `GET /api/comments` - returns relevant comments (filtered by `data`/`params`)
-* `GET /api/comments/:id` - returns a comment
-* `POST /api/comments` - creates a comment
+* `POST /api/comments` - create a comment
 * `PATCH /api/comments/:id` - edit a comment
 * `DELETE /api/comments/:id` - remove a comment
 
@@ -24,5 +22,6 @@
 * `GET /api/products/:id` - shows a specific product and it's information (product show page)
 
 ### `cart_items`
-* `GET /api/carts` - returns all of the products in the user's shopping cart
-* `PATCH /api/carts/:id` - updates the cart number of items
+* `POST /api/cart_items` - adds a product to the user's shopping cart
+* `PATCH /api/cart_items/:id` - updates the number of items in the user's shopping cart
+* `DELETE /api/cart_items/:id` - removes a product from the user's shopping cart
