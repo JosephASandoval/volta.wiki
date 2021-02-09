@@ -39,17 +39,15 @@
 | column name      | data type | details               |
 |------------------|-----------|-----------------------|
 | `id`             | integer   | not null, primary key |
-| `name`           | string    | not null, indexed     |
-| `price`          | integer   | not null, indexed     |
-| `exterior_color` | string    | not null, indexed     |
-| `interior_color` | string    | not null, indexed     |
-| `wheel_type`     | string    | not null, indexed     |
-| `trim`           | string    | not null, indexed     |
-| `self_driving`   | boolean   | not null, indexed     |
+| `name`           | string    | not null              |
+| `price`          | integer   | not null              |
+| `exterior_color` | string    | not null              |
+| `interior_color` | string    | not null              |
+| `wheel_type`     | string    | not null              |
+| `trim`           | string    | not null              |
+| `self_driving`   | boolean   | not null              |
 | `created_at`     | datetime  | not null              |
 | `updated_at`     | datetime  | not null              |
-
-* index on `name`, `price`, `exterior_color`, `interior_color`, `wheel_type`, `trim` and `self_driving`
 
 ## `cart_items`
 
