@@ -51,15 +51,18 @@
 
 * index on `name`, `price`, `exterior_color`, `interior_color`, `wheel_type`, `trim` and `self_driving`
 
-## `carts`
+## `cart_items`
 
 | column name   | data type | details                        |
 |---------------|-----------|--------------------------------|
 | `id`          |  integer  | not null, primary key          |
 | `owner_id`    |  integer  | not null, indexed, foreign key |
+| `product_id`  |  integer  | not null, indexed, foreign key |
 | `item_count`  |  integer  |                                |
 | `created_at`  |  datetime | not null                       |
 | `updated_at`  |  datetime | not null                       |
 
 * `owner_id` references `users` table
 * index on `owner_id`
+* `product_id` references `products` table
+* index on `product_id`
