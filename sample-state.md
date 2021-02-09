@@ -84,7 +84,7 @@
     modalOpen: true
   },
   errors: {
-    errors: []
+    sessionErrors: []
   }
 }
 
