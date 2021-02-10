@@ -2,7 +2,7 @@ Welcome to the volta wiki!
 
 # **Volta Design Documents**
 
-[Volta Live](https://github.com/JosephASandoval/volta/wiki)
+[Volta Live](https://sandoval-volta.herokuapp.com/#/)
 
 * [MVP list](https://github.com/JosephASandoval/volta/wiki/mvp-list)
 * [Schema](https://github.com/JosephASandoval/volta/wiki/schema)
