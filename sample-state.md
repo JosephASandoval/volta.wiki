@@ -78,7 +78,7 @@
     } 
   },
   session: {
-    currentUser: 1
+    id: 1
   },
   ui: {
     modalOpen: true
