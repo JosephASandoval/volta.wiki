@@ -6,12 +6,16 @@
       1: {
         id: 1,
         username: "The_Real_Elon_Musk",
-        email: "spacex123@gmail.com"
+        email: "spacex123@gmail.com",
+        firstName: "Elon",
+        lastName: "Musk"
       },
       2: {
         id: 2,
         username: "Alessandro_Volta",
         email: "electro@gmail.com"
+        firstName: "Alessandro",
+        lastName: "Volta"
       }
     },
     comments: {
