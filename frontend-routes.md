@@ -2,9 +2,9 @@
 + `/`
   + `Splash`
 + `/login`
-  + `SessionForm`
+  + `LoginContainer`
 + `/signup`
-  + `SessionForm`
+  + `SignupContainer`
 + `/cart_items` - show user's shopping cart
   + `CartItemsIndex`
 + `/purchased_items` - show user's purchase history
