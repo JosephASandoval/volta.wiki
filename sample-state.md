@@ -13,7 +13,7 @@
       2: {
         id: 2,
         username: "Alessandro_Volta",
-        email: "electro@gmail.com"
+        email: "electro@gmail.com",
         firstName: "Alessandro",
         lastName: "Volta"
       }
