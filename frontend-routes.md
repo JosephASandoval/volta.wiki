@@ -9,7 +9,7 @@
   + `CartItemsIndex`
 + `/purchased_items` - show user's purchase history
   + `PurchasedItemsIndex`
-+ `/users/:userId` - user profile including their comments, purchase history and profile picture
++ `/users` - user profile including their comments, purchase history and profile picture
   + `UserProfile`
   + `CommentIndex`
 + `/products/:productId` - product profile that includes prices, details and comments
