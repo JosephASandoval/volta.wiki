@@ -18,6 +18,7 @@
 * `DELETE /api/comments/:id` - remove a comment
 
 ### `products`
+* `POST /api/products` - create a custom product
 * `GET /api/products/:id` - shows a specific product and it's information (product show page)
 
 ### `cart_items`
