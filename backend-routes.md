@@ -18,7 +18,6 @@
 * `DELETE /api/comments/:id` - remove a comment
 
 ### `products`
-* `GET /api/products` - returns all of the products (very similar to home page)
 * `GET /api/products/:id` - shows a specific product and it's information (product show page)
 
 ### `cart_items`
