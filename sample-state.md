@@ -34,7 +34,7 @@
     },
     products: {
       1: {
-        id: 2,
+        id: 1,
         name: "Model 3",
         price: 36000,
         exteriorColor: "white",
