@@ -20,7 +20,6 @@
 ### `products`
 * `GET /api/products` - returns all of the products (similar to homepage)
 * `GET /api/products/:id` - shows a specific product and it's information (product show page)
-* `POST /api/products` - create a custom product
 
 ### `cart_items`
 * `POST /api/cart_items` - adds a product to the user's shopping cart
