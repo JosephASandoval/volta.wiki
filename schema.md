@@ -18,12 +18,13 @@
 * index on `email, unique: true`
 * index on `session_token, unique: true`
 
-## `comments`
+## `reviews`
 
 | column name   | data type | details                        |
 |---------------|-----------|--------------------------------|
 | `id`          |  integer  | not null, primary key          |
-| `body`        |     text  | not null                       |
+| `content`     |     text  | not null                       |
+| `rating`      |  integer  | not null                       |
 | `author_id`   |  integer  | not null, indexed, foreign key |
 | `product_id`  |  integer  | not null, indexed, foreign key |
 | `created_at`  |  datetime | not null                       |
