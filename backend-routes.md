@@ -8,24 +8,22 @@
 ### `users`
 * `POST /api/users` - sign up
 
-### `session`
-* `POST /api/session` - log in
-* `DELETE /api/session` - log out
-
-### `comments`
-* `POST /api/comments` - create a comment
-* `PATCH /api/comments/:id` - edit a comment
-* `DELETE /api/comments/:id` - remove a comment
-
 ### `products`
-* `GET /api/products` - returns all of the products (similar to homepage)
-* `GET /api/products/:id` - shows a specific product and it's information (product show page)
+* `GET /api/products` - return all products
+* `GET /api/products/:id` - return a product
+
+### `session`
+* `DELETE /api/session` - log out
+* `POST /api/session` - log in
 
 ### `cart_items`
+* `GET /api/cart_items` - return all cart items
 * `POST /api/cart_items` - adds a product to the user's shopping cart
 * `PATCH /api/cart_items/:id` - updates the number of items in the user's shopping cart
 * `DELETE /api/cart_items/:id` - removes a product from the user's shopping cart
 
-### `purchased_items`
-* `GET /api/purchased_items` - returns all of the products a user purchased
-* `POST /api/purchased_items` - adds a product to the user's purchase history
+### `reviews`
+* `GET /api/reviews` - return all reviews
+* `POST /api/reviews` - create a review
+* `GET /api/reviews/:id` - return a review
+* `DELETE /api/reviews/:id` - remove a review
