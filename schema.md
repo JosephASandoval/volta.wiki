@@ -37,18 +37,18 @@
 
 ## `products`
 
-| column name      | data type | details               |
-|------------------|-----------|-----------------------|
-| `id`             | integer   | not null, primary key |
-| `name`           | string    | not null              |
-| `price`          | float     | not null              |
-| `exterior_color` | string    | not null              |
-| `interior_color` | string    | not null              |
-| `wheel_type`     | string    | not null              |
-| `trim`           | string    | not null              |
-| `self_driving`   | boolean   | not null              |
-| `created_at`     | datetime  | not null              |
-| `updated_at`     | datetime  | not null              |
+| column name    | data type | details               |
+|----------------|-----------|-----------------------|
+| `id`           | integer   | not null, primary key |
+| `name`         | string    | not null              |
+| `price`        | float     | not null              |
+| `exterior`     | string    | not null              |
+| `interior`     | string    | not null              |
+| `wheel_type`   | string    | not null              |
+| `view`         | string    | not null              |
+| `self_driving` | boolean   | not null              |
+| `created_at`   | datetime  | not null              |
+| `updated_at`   | datetime  | not null              |
 
 ## `cart_items`
 
@@ -63,20 +63,5 @@
 
 * `user_id` references `users` table
 * index on `user_id`
-* `product_id` references `products` table
-* index on `product_id`
-
-## `purchased_items`
-
-| column name   | data type | details                        |
-|---------------|-----------|--------------------------------|
-| `id`          |  integer  | not null, primary key          |
-| `owner_id`    |  integer  | not null, indexed, foreign key |
-| `product_id`  |  integer  | not null, indexed, foreign key |
-| `created_at`  |  datetime | not null                       |
-| `updated_at`  |  datetime | not null                       |
-
-* `owner_id` references `users` table
-* index on `owner_id`
 * `product_id` references `products` table
 * index on `product_id`
