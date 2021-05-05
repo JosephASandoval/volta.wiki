@@ -18,16 +18,18 @@
         lastName: "Volta"
       }
     },
-    comments: {
+    reviews: {
       1: {
         id: 1,
-        body: "Really fast!",
+        content: "Really fast!",
+        rating: 5,
         authorId: 17,
         productId: 2
       },
       2: {
         id: 2,
-        body: "Great look!",
+        content: "Great look!",
+        rating: 4,
         authorId: 23,
         productId: 1
       }
@@ -37,58 +39,44 @@
         id: 1,
         name: "Model 3",
         price: 36000,
-        exteriorColor: "white",
-        interiorColor: "black",
+        exterior: "white",
+        interior: "black",
         wheelType: "Aero Wheels",
-        trim: "Standard",
+        view: "front=",
         selfDriving: false
       },
       2: {
         id: 2,
         name: "Model S",
         price: 78000,
-        exteriorColor: "red",
-        interiorColor: "cream",
+        exterior: "red",
+        interior: "cream",
         wheelType: "Arachnid Wheels",
-        trim: "Premium",
+        view: "rear",
         selfDriving: true
       }
     },
     cartItems: {
       1: {
         id: 1,
-        ownerId: 16,
+        userId: 16,
         productId: 2,
-        itemCount: 2
+        quantity: 2
       },
       2: {
         id: 2,
-        ownerId: 34,
+        userId: 34,
         productId: 1,
-        itemCount: 3
+        quantity: 3
       }
-    },
-    purchasedItems: {
-      1: {
-        id: 3,
-        ownerId: 43,
-        productId: 2
-      },
-      2: {
-        id: 4,
-        ownerId: 57,
-        productId: 4
-      }
-    } 
+    }
   },
   session: {
     id: 1
   },
-  ui: {
-    modalOpen: true
-  },
   errors: {
-    sessionErrors: []
+    sessionErrors: [],
+    reviewErrors: []
   }
 }
 
