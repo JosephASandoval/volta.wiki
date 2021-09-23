@@ -42,7 +42,7 @@
         exterior: "white",
         interior: "black",
         wheelType: "Aero Wheels",
-        view: "front=",
+        view: "front",
         selfDriving: false
       },
       2: {
